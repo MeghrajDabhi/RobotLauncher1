@@ -7,6 +7,12 @@
     },
     "rapid_snowball": {
       "textures": "textures/items/rapid_snowball"
+    },
+    "rapid_bow": {
+      "textures": "textures/items/rapid_bow"
+    },
+    "rapid_arrow": {
+      "textures": "textures/items/rapid_arrow"
     }
   }
 }
