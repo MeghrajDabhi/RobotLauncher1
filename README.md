@@ -1,27 +1,22 @@
-# Rapid Throwables — Minecraft Bedrock 1.21.x
+# Rapid Throwables & Rapid Bow — Minecraft Bedrock 1.21.x
 
-A Bedrock add-on source project containing a Behavior Pack and Resource Pack for custom rapid-use Wind Charge and Snowball items.
-
-## Build
-1. Open the **Actions** tab.
-2. Run **Build Bedrock Add-on** (or push a commit).
-3. Download the `Rapid-Throwables-MCAddon` artifact from the workflow run.
-4. Open the downloaded `.mcaddon` with Minecraft for Windows and activate both packs in a world.
+A Bedrock add-on with zero-use-duration throwable items and a custom rapid-fire bow.
 
 ## Give commands
 - `/give @s rapid:wind_charge`
 - `/give @s rapid:snowball`
+- `/give @s rapid:rapid_bow`
+- `/give @s rapid:arrow 64`
 
-The custom items use a zero-second item cooldown and vanilla projectile entities. They are separate custom items; they do not replace vanilla items.
+## How to use
+- Hold/use Rapid Wind Charge or Rapid Snowball repeatedly. The items use `minecraft:use_modifiers` with a zero-second use duration and a zero-second cooldown.
+- Equip Rapid Bow and hold/use to fire without the normal bow draw charge. It accepts both vanilla arrows and Rapid Arrows.
+- In Survival, arrows are consumed normally. In Creative, the shooter can use its configured creative ammunition behavior.
 
-## Important behavior notes
-- This removes the custom item's configured cooldown. It does not change vanilla projectile physics.
-- Wind Charge blast/self-knockback remains vanilla. This add-on does **not** remove wind-charge recoil/knockback.
-- Multiplayer use depends on the server allowing custom add-ons.
-- Bedrock item schemas can change between 1.21 minor releases. Packaging success is not proof of in-game compatibility on every 1.21.x build.
+## Notes
+- These are custom items; vanilla items and vanilla bow behavior are unchanged.
+- Wind Charge explosion and player knockback remain vanilla.
+- Packaging success does not prove in-game compatibility on every 1.21.x minor version. Test in a world with both packs enabled.
 
-## Source layout
-- `Behavior_Pack/` — item definitions and manifest
-- `Resource_Pack/` — textures, atlas and manifest
-- `.github/workflows/build.yml` — creates installable `.mcpack` and `.mcaddon` artifacts
-- `tools/generate_textures.py` — generates the two PNG item icons during CI
+## Build
+Push to `main` or run **Build Bedrock Add-on** in GitHub Actions, then download the generated artifact.
