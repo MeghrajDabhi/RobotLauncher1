@@ -2,12 +2,12 @@
   "format_version": 2,
   "header": {
     "name": "Rapid Throwables RP",
-    "description": "Custom icons for Rapid Throwables items.",
+    "description": "Icons for rapid throwables and rapid-fire bow.",
     "uuid": "c7b1a2e4-6f83-4d90-a5b2-9e1c7f3d8a60",
     "version": [
       1,
       0,
-      0
+      1
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        0
+        1
       ]
     }
   ]
