@@ -14,6 +14,9 @@
         "category": "rapid_snowball",
         "duration": 0
       },
+      "minecraft:use_modifiers": {
+        "use_duration": 0
+      },
       "minecraft:throwable": {
         "do_swing_animation": true
       },
