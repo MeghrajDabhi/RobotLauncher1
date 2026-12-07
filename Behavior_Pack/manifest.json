@@ -2,12 +2,12 @@
   "format_version": 2,
   "header": {
     "name": "Rapid Throwables BP",
-    "description": "Custom rapid-use Wind Charge and Snowball items for Bedrock 1.21.x.",
+    "description": "Rapid Wind Charge, Snowball and rapid-fire bow for Bedrock 1.21.x.",
     "uuid": "8d0d4a7b-44c9-4b62-8e13-7f14b43d5a11",
     "version": [
       1,
       0,
-      0
+      1
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        0
+        1
       ]
     }
   ],
@@ -32,7 +32,7 @@
       "version": [
         1,
         0,
-        0
+        1
       ]
     }
   ]
