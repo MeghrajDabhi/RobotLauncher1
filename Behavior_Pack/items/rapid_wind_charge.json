@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "rapid:wind_charge"
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "Rapid Wind Charge"
+      },
+      "minecraft:icon": "rapid_wind_charge",
+      "minecraft:max_stack_size": 64,
+      "minecraft:cooldown": {
+        "category": "rapid_wind_charge",
+        "duration": 0
+      },
+      "minecraft:throwable": {
+        "do_swing_animation": true
+      },
+      "minecraft:projectile": {
+        "projectile_entity": "minecraft:wind_charge_projectile"
+      }
+    }
+  }
+}
