@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "Rapid Throwables RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "rapid_wind_charge": {
+      "textures": "textures/items/rapid_wind_charge"
+    },
+    "rapid_snowball": {
+      "textures": "textures/items/rapid_snowball"
+    }
+  }
+}
