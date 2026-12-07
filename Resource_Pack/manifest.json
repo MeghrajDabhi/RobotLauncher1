@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Rapid Throwables RP",
+    "description": "Custom icons for Rapid Throwables items.",
+    "uuid": "c7b1a2e4-6f83-4d90-a5b2-9e1c7f3d8a60",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "3e9a6c12-5f74-4b81-9d20-6a3f8c1e7b50",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
